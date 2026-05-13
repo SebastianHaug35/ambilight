@@ -1,0 +1,23 @@
+.env
+*.local
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+logs/
+
+# Build outputs
+esp-coordinator-src/build/
+esp-standalone-controller-src/build/
+
+# Large external dependencies / generated content
+esp-idf-v5.5/
+firmware/
+mqtt-broker/node_modules/
+zigbee2mqtt/node_modules/
+zigbee2mqtt/dist/
+zigbee2mqtt/data/log/
+zigbee2mqtt/z2m.err.log
+zigbee2mqtt/z2m.out.log

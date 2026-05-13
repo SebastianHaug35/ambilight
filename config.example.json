@@ -1,0 +1,26 @@
+{
+  "wled": {
+    "host": "192.168.178.50",
+    "port": 4048
+  },
+  "capture": {
+    "monitor": 1,
+    "fps": 30,
+    "sample_depth": 36,
+    "resize_scale": 0.35
+  },
+  "leds": {
+    "top": 30,
+    "right": 16,
+    "bottom": 30,
+    "left": 16,
+    "start_corner": "bottom_left",
+    "clockwise": true
+  },
+  "color": {
+    "brightness": 0.8,
+    "minimum_brightness": 0.02,
+    "smoothing": 0.55,
+    "gamma": 2.2
+  }
+}
